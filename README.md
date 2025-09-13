@@ -1,2 +1,2 @@
 # EmployeeManagement
-First Learning Project
+First Angular Learning Project
