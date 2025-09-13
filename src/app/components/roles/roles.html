@@ -1,0 +1,69 @@
+
+<div class="row">
+    <div class="col-12">
+        <table class="table table-bordered">
+            <thead>
+                <tr>
+                    <th>Serial</th>
+                    <th>Role</th>
+                </tr>
+            </thead>
+            <tbody>
+                @for (item of roleList; track item.roleId; let srno = $index) {
+                    @if(item.role != "string") {
+                    <tr>
+                        <td>{{srno+1}}</td>
+                        <td>{{item.role}}</td>
+                    </tr>
+                    }
+                }
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<!-- <div class="row">
+    <div class="col-3">
+        <p>roles works!</p>
+    </div>
+    <div class="col-3">
+        <p>{{projectName}}</p>
+    </div>
+    <div class="col-3">
+        <p>{{angularVersion}}</p>
+    </div>
+    <div class="col-3">
+        <p>{{ddlCity}}</p>
+    </div>
+</div> -->
+
+<!-- <div class="row">
+    <div class="col-4">
+        <input [type]="inputType"/>
+     </div>
+    <div class="col-4">
+        <input type="text" [value]="projectName" class="form-control"/>
+    </div>
+    <div class="col-4">
+        <input type="text" class="form-control" [(ngModel)]="projectName"/>
+    </div>
+    <div class="col-4">
+        <select [(ngModel)]="ddlCity" class="form-control">
+            <option value="KHI">Karachi</option>
+            <option value="LHR">Lahore</option>
+            <option value="ISB">Islamabad</option>
+        </select>
+    </div>
+</div> -->
+
+<!-- <div class="row">
+    <div class="col-3">
+        <button class="btn btn-success" (click)="showWelcomeAlert()">Show Alert</button>
+    </div>
+    <div class="col-3">
+        <button class="btn btn-success" (click)="showMessage('Dot Net Developer')" >Dot Net</button>
+    </div>
+    <div class="col-3">
+        <button class="btn btn-success" (click)="showMessage('React Developer')" >React Developer</button>
+    </div>
+</div> -->
